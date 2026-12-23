@@ -1,0 +1,95 @@
+@font-face { font-family: 'Inter Variable'; font-weight: 100 900; font-display: swap; src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Manrope Variable'; font-weight: 200 800; font-display: swap; src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-weight: 400; font-display: swap; src: url('@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-weight: 600; font-display: swap; src: url('@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2') format('woff2'); }
+
+:root {
+  /* The seven approved blues, light to deep */
+  --blue-1: #edf2fb;
+  --blue-2: #e2eafc;
+  --blue-3: #d7e3fc;
+  --blue-4: #ccdbfd;
+  --blue-5: #c1d3fe;
+  --blue-6: #b6ccfe;
+  --blue-7: #abc4ff;
+
+  --bg: var(--blue-1);
+  --bg-2: var(--blue-2);
+  --wave: var(--blue-4);
+  --selected: var(--blue-5);
+  --hover: var(--blue-6);
+  --primary: var(--blue-7);
+  --on-primary: #12203f;
+
+  --ink: #12203f;
+  --ink2: #3a4869;
+  --ink3: #52607f;
+  --link: #27408b;
+  --line: rgb(39 64 139 / 0.14);
+  --line-strong: rgb(39 64 139 / 0.5);
+
+  --glass: rgb(215 227 252 / 0.62);
+  --glass-edge: rgb(255 255 255 / 0.85);
+  --surface: rgb(255 255 255 / 0.86);
+  --surface-solid: #fbfcff;
+  --field: #ffffff;
+  --mark: var(--blue-5);
+  --veil: rgb(215 227 252 / 0.55);
+
+  --shadow-1: 0 1px 2px rgb(39 64 139 / 0.06), 0 6px 18px -8px rgb(39 64 139 / 0.18);
+  --shadow-2: 0 2px 4px rgb(39 64 139 / 0.06), 0 24px 56px -18px rgb(39 64 139 / 0.32);
+
+  --ok: #17603f; --ok-bg: #dcf2e7;
+  --bad: #8c2c3b; --bad-bg: #fae4e7;
+  --warn: #7a4b06; --warn-bg: #fcefd2;
+  --calm: #3d4a7c; --calm-bg: #e3e8f9;
+
+  --font-head: 'Manrope Variable', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+  --font-num: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --fast: 160ms;
+  --mid: 260ms;
+
+  --nav-h: 76px;
+  --dock-h: 0px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+[data-theme='dark'] {
+  --bg: #0d1730;
+  --bg-2: #13203f;
+  --wave: #203463;
+  --selected: #2b4377;
+  --hover: #35508c;
+  --primary: var(--blue-7);
+  --on-primary: #0d1730;
+
+  --ink: #e9effd;
+  --ink2: #bccaea;
+  --ink3: #9fb0d6;
+  --link: #b6ccfe;
+  --line: rgb(182 204 254 / 0.16);
+  --line-strong: rgb(182 204 254 / 0.5);
+
+  --glass: rgb(27 43 82 / 0.72);
+  --glass-edge: rgb(182 204 254 / 0.2);
+  --surface: rgb(22 35 68 / 0.88);
+  --surface-solid: #16244a;
+  --field: #14224a;
+  --mark: #3b5697;
+  --veil: rgb(9 16 34 / 0.6);
+
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.25), 0 6px 18px -8px rgb(0 0 0 / 0.5);
+  --shadow-2: 0 2px 4px rgb(0 0 0 / 0.25), 0 24px 56px -18px rgb(0 0 0 / 0.7);
+
+  --ok: #9be3c0; --ok-bg: #16402f;
+  --bad: #ffb9c3; --bad-bg: #4c1f2b;
+  --warn: #f8d595; --warn-bg: #44330f;
+  --calm: #c5d1fb; --calm-bg: #293764;
+}
+
+@media (max-width: 767px) {
+  :root { --nav-h: 60px; --dock-h: calc(64px + var(--safe-b)); }
+}

@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@import './tokens.css';
+@import './base.css' layer(components);
+@import './parts.css' layer(components);
+@import './overlays.css' layer(components);
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-head);
+  --font-mono: var(--font-num);
+  --color-ink: var(--ink);
+  --color-ink2: var(--ink2);
+  --color-ink3: var(--ink3);
+}

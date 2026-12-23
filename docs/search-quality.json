@@ -1,0 +1,202 @@
+{
+  "table": [
+    {
+      "name": "Exact current name",
+      "ours": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 3.2,
+        "relevantPct": 59.8,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 166,
+        "relevantPct": 1.2,
+        "misses": []
+      }
+    },
+    {
+      "name": "Current name, 1 typo in first word",
+      "ours": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 3.2,
+        "relevantPct": 100,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 600,
+        "top1": 96.7,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 43.5,
+        "relevantPct": 7.5,
+        "misses": []
+      }
+    },
+    {
+      "name": "Current name, typo in both words",
+      "ours": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 3.2,
+        "relevantPct": 100,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 600,
+        "top1": 96,
+        "top3": 99.8,
+        "top5": 100,
+        "avgShown": 26.2,
+        "relevantPct": 12.4,
+        "misses": []
+      }
+    },
+    {
+      "name": "Exact old name",
+      "ours": {
+        "queries": 90,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 3.1,
+        "relevantPct": 64.4,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 90,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 116,
+        "relevantPct": 1.7,
+        "misses": []
+      }
+    },
+    {
+      "name": "Old name, 1 typo in first word",
+      "ours": {
+        "queries": 90,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 3.1,
+        "relevantPct": 100,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 90,
+        "top1": 98.9,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 43.2,
+        "relevantPct": 7.2,
+        "misses": []
+      }
+    },
+    {
+      "name": "Exact company number",
+      "ours": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 1,
+        "relevantPct": 100,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 5.7,
+        "relevantPct": 17.5,
+        "misses": []
+      }
+    },
+    {
+      "name": "Last 6 digits of number",
+      "ours": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 1,
+        "relevantPct": 100,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 19.7,
+        "relevantPct": 5.1,
+        "misses": []
+      }
+    },
+    {
+      "name": "Company number, 1 wrong digit",
+      "ours": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 1,
+        "relevantPct": 100,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 600,
+        "top1": 100,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 4.7,
+        "relevantPct": 21.3,
+        "misses": []
+      }
+    },
+    {
+      "name": "Hand-written misspellings",
+      "ours": {
+        "queries": 62,
+        "top1": 80.6,
+        "top3": 100,
+        "top5": 100,
+        "avgShown": 3.7,
+        "relevantPct": 70,
+        "misses": []
+      },
+      "fuse": {
+        "queries": 62,
+        "top1": 64.5,
+        "top3": 95.2,
+        "top5": 98.4,
+        "avgShown": 40.2,
+        "relevantPct": 6.4,
+        "misses": [
+          "TRADING BLUEPEAK"
+        ]
+      }
+    }
+  ],
+  "irrelevant": {
+    "queries": 56,
+    "oursReturned": [],
+    "fuseReturned": 5
+  },
+  "oldNameRecall": 1,
+  "sameNameRecall": 1
+}
